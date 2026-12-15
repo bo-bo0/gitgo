@@ -277,11 +277,11 @@ bool whoops_check(int argc, const char** argv)
 
     const char* whps = "whoops"; 
     int len = strlen(whps);
-    if ((argc == 2 || argc == 3) && (strncmp(argv[1], whps, len) == 0)) 
+    if ((argc == 2 || argc == 3) && (strcmp(argv[1], whps) == 0)) 
     {
         if (argc == 3) 
         {
-            if (strncmp(argv[2], "-y", strlen(argv[2])) == 0) 
+            if (strcmp(argv[2], "-y") == 0) 
             { do_whoops = true; }
         }
         else if (argc == 2) 
