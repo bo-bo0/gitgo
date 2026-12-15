@@ -276,7 +276,7 @@ bool whoops_check(int argc, const char** argv)
     bool do_whoops = false;
 
     const char* whps = "whoops"; 
-    int len = strlen(whps);
+    
     if ((argc == 2 || argc == 3) && (strcmp(argv[1], whps) == 0)) 
     {
         if (argc == 3) 
